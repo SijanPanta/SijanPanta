@@ -1,31 +1,104 @@
-# 💫 About Me:
-🎓 IT Undergraduate | University in Nepal<br><br>💻 Systems Programming & Compiler Construction<br><br>🔐 Network Security & Cryptography Projects (RSA, Hill, Playfair, Vernam)<br><br>🏆 Hackathon Participant & Best Project Award Winner<br><br>🤝 Fonepay Student Ambassador | Promoting Digital Payments<br><br>🧾 ASCOL IT Club Treasurer | Event Planning & Budget Management | Advisor <br><br>🌐 Contributor to Open-Source & Community Tech Projects<br><br>📚 Passionate about Learning, Teaching & Building Impactful Software
+# 💫 About Me
 
-
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/sijan_panta15) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/sijanpanta) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:cjan1102@gmail.com) 
-
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![.Net](https://img.shields.io/badge/.NET-5C2D91?style=for-the-badge&logo=.net&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=sijanpanta&theme=radical&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=sijanpanta&theme=radical&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=sijanpanta&theme=radical&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
-
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=sijanpanta&theme=radical&no-frame=false&no-bg=true&margin-w=4)
-
-## 📈 Contribution Graph
-
-![GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=sijanpanta&theme=dracula&hide_border=true)
-
-
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
-
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=sijanpanta&limit=5&theme=dark&combine_all_yearly_contributions=true)
+🎓 **IT Undergraduate | University in Nepal**  
+💻 **Systems Programming & Compiler Construction**  
+🔐 **Network Security & Cryptography** (RSA, Hill, Playfair, Vernam)  
+🏆 **Hackathon Participant & Best Project Award Winner**  
+🤝 **Fonepay Student Ambassador** — Promoting Digital Payments  
+🧾 **ASCOL IT Club Treasurer & Advisor** — Event Planning & Budget Management  
+🌐 **Open-Source & Community Tech Contributor**  
+📚 **Passionate about Learning, Teaching & Building Impactful Software**
 
 ---
 
+## 🌐 Connect with Me
 
+[![Instagram](https://img.shields.io/badge/Instagram-%23181717.svg?logo=Instagram&logoColor=E4405F)](https://instagram.com/sijan_panta15)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%23181717.svg?logo=linkedin&logoColor=0A66C2)](https://linkedin.com/in/sijanpanta)
+[![Email](https://img.shields.io/badge/Email-%23181717.svg?logo=gmail&logoColor=D14836)](mailto:cjan1102@gmail.com)
+
+---
+
+## 💻 Tech Stack
+
+### 🔹 Languages & Systems
+![C](https://img.shields.io/badge/C-%23000000.svg?style=for-the-badge&logo=c&logoColor=white)
+![C++](https://img.shields.io/badge/C++-%23000000.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-%23000000.svg?style=for-the-badge&logo=javascript)
+![TypeScript](https://img.shields.io/badge/TypeScript-%23000000.svg?style=for-the-badge&logo=typescript)
+
+### 🔹 Web, Frameworks & Backend
+
+#### Frontend
+![HTML5](https://img.shields.io/badge/HTML5-%23000000.svg?style=for-the-badge&logo=html5)
+![CSS3](https://img.shields.io/badge/CSS3-%23000000.svg?style=for-the-badge&logo=css3)
+![React](https://img.shields.io/badge/React-%23000000.svg?style=for-the-badge&logo=react)
+![Next.js](https://img.shields.io/badge/Next.js-%23000000.svg?style=for-the-badge&logo=next.js)
+
+#### Backend & APIs
+![Node.js](https://img.shields.io/badge/Node.js-%23000000.svg?style=for-the-badge&logo=node.js)
+![Express.js](https://img.shields.io/badge/Express.js-%23000000.svg?style=for-the-badge&logo=express)
+![Socket.IO](https://img.shields.io/badge/Socket.IO-%23000000.svg?style=for-the-badge&logo=socket.io)
+![REST API](https://img.shields.io/badge/REST_API-%23000000.svg?style=for-the-badge)
+
+#### Databases & ORM
+![MySQL](https://img.shields.io/badge/MySQL-%23000000.svg?style=for-the-badge&logo=mysql)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-%23000000.svg?style=for-the-badge&logo=postgresql)
+![Sequelize](https://img.shields.io/badge/Sequelize-%23000000.svg?style=for-the-badge&logo=sequelize)
+
+#### Authentication & Security
+![JWT](https://img.shields.io/badge/JWT-%23000000.svg?style=for-the-badge&logo=jsonwebtoken)
+![Bcrypt](https://img.shields.io/badge/Bcrypt-%23000000.svg?style=for-the-badge)
+![OAuth](https://img.shields.io/badge/OAuth-%23000000.svg?style=for-the-badge)
+
+#### DevOps & Tooling
+![Docker](https://img.shields.io/badge/Docker-%23000000.svg?style=for-the-badge&logo=docker)
+![Git](https://img.shields.io/badge/Git-%23000000.svg?style=for-the-badge&logo=git)
+![GitHub](https://img.shields.io/badge/GitHub-%23000000.svg?style=for-the-badge&logo=github)
+![Linux](https://img.shields.io/badge/Linux-%23000000.svg?style=for-the-badge&logo=linux)
+
+
+## 📊 GitHub Analytics
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=sijanpanta&show_icons=true&theme=tokyonight&hide_border=true)
+![GitHub Streak](https://nirzak-streak-stats.vercel.app/?user=sijanpanta&theme=tokyonight&hide_border=true)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=sijanpanta&layout=compact&theme=tokyonight&hide_border=true)
+
+---
+
+## 📈 Contribution Graph
+
+![GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=sijanpanta&theme=tokyo-night&hide_border=true)
+
+---
+
+## 🏆 Achievements & Trophies
+
+![GitHub Trophies](https://github-profile-trophy.vercel.app/?username=sijanpanta&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4)
+
+---
+
+## ✍️ Developer Wisdom
+
+![Dev Quote](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight)
+
+---
+
+## 🔝 Top Contributed Repositories
+
+![Top Repos](https://github-contributor-stats.vercel.app/api?username=sijanpanta&limit=5&theme=tokyonight&combine_all_yearly_contributions=true)
+
+---
+
+## 👀 Profile Views
+
+![Profile Views](https://komarev.com/ghpvc/?username=sijanpanta&color=0e75b6&style=flat)
+
+---
+
+### ⚡ Fun Fact
+> I enjoy breaking systems just to understand how to build them better.
+
+---
+
+⭐ *If you like my work, consider following — let’s build something impactful together.*
