@@ -1,12 +1,11 @@
 # 💫 About Me
 
 🎓 **IT Undergraduate | University in Nepal**  
-💻 **Systems Programming & Compiler Construction**  
+💻 **Full Stack Developer**  
 🔐 **Network Security & Cryptography** (RSA, Hill, Playfair, Vernam)  
 🏆 **Hackathon Participant & Best Project Award Winner**  
 🤝 **Fonepay Student Ambassador** — Promoting Digital Payments  
 🧾 **ASCOL IT Club Treasurer & Advisor** — Event Planning & Budget Management  
-🌐 **Open-Source & Community Tech Contributor**  
 📚 **Passionate about Learning, Teaching & Building Impactful Software**
 
 ---
